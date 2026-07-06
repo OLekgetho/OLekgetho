@@ -5,9 +5,8 @@
 <p align="center">
   <!-- <img src="https://komarev.com/ghpvc/?username=OLekgetho&label=Profile+views&color=0e75b6&style=flat-square" alt="Profile views"/>
   &nbsp; -->
-  <img src="https://img.shields.io/badge/Playing-Nothing-blue?style=for-the-badge&logo=playstation&logoColor=white" alt="playing" />
   <img src="https://img.shields.io/badge/Coding-DevFocus-cyan?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="coding" />
-  <img src="https://img.shields.io/badge/Spotify-The%20Fall%20Off-green?style=for-the-badge&logo=spotify&logoColor=white" alt="spotify" />
+  <img src="https://img.shields.io/badge/Spotify-2014%20Forest%20Hills%20Drive-green?style=for-the-badge&logo=spotify&logoColor=white" alt="spotify" />
 </p>
 </p>
 
@@ -15,8 +14,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a passionate **Full Stack Software Engineer** from **South Africa** 🇿🇦  
-I love building scalable applications, clean architecture, and learning new technologies.
+Building DevFocus - a timer that knows what you shipped.
 
 ```yaml
 name: Ofentse Lekgetho
