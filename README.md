@@ -5,7 +5,7 @@
 <p align="center">
   <!-- <img src="https://komarev.com/ghpvc/?username=OLekgetho&label=Profile+views&color=0e75b6&style=flat-square" alt="Profile views"/>
   &nbsp; -->
-  <img src="https://img.shields.io/badge/Coding-DevFocus-cyan?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="coding" />
+  <img src="https://img.shields.io/badge/Coding-Ahead-cyan?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="coding" />
   <img src="https://img.shields.io/badge/Spotify-2014%20Forest%20Hills%20Drive-green?style=for-the-badge&logo=spotify&logoColor=white" alt="spotify" />
 </p>
 </p>
@@ -14,11 +14,9 @@
 
 ### 👨‍💻 About Me
 
-Building DevFocus - a timer that knows what you shipped.
-
 ```yaml
 name: Ofentse Lekgetho
-currently_working_on: DevFocus App
+currently_working_on: Ahead
 hobbies:
   - Football (⚽️)
   - Basketball (🏀)
