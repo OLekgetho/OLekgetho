@@ -34,7 +34,3 @@ A team project that reads bank statements from PDFs on AWS.
 | **Backend** | Spring Boot, REST APIs, PostgreSQL, Redis, RabbitMQ |
 | **Cloud and DevOps** | AWS, Terraform, Docker, GitHub Actions |
 | **Frontend** | React Native |
-
-## Outside work
-
-Football, basketball, gaming and anime.
