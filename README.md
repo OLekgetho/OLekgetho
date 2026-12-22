@@ -4,6 +4,8 @@ I'm a software engineer in Sandton, South Africa. I build backends in Java and S
 
 **Right now** I'm building **Ahead**, a serverless product in plain Java 25 on AWS. The code is private while I work on it.
 
+**Get in touch:** [LinkedIn](https://www.linkedin.com/in/olekgetho)
+
 ## Projects
 
 ### [DevFocus](https://github.com/OLekgetho/DevFocus)
